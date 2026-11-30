@@ -1,0 +1,5 @@
+# Runtime output: logs, reports and backups can contain user data
+logs/
+reports/
+backups/
+*-results-*.csv
