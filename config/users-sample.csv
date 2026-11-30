@@ -1,0 +1,4 @@
+FirstName,LastName,Department,Title,OU,Manager,Groups
+Dana,Levi,IT,System Administrator,,,"IT-Team;VPN-Users"
+Yossi,Cohen,Finance,Accountant,"OU=Finance,OU=Users,OU=Company,DC=contoso,DC=com",,"Finance-Team"
+Noa,Mizrahi,Sales,Account Manager,,,"Sales-Team;CRM-Users"
